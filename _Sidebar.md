@@ -4,3 +4,6 @@
   * [[Creating Plugins]]
   * [[Attributes]]
   * [[Timers]]
+* **Getting Acquainted with RSmod**
+  * [[Project-Structure]]
+  * [[Packets]]
